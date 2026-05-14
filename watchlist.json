@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Chicago Fire",
+    "hydracker_id": "5668",
+    "sonarr_id": 3,
+    "zt_url": "?p=serie&id=25504-chicago-fire-saison14"
+  },
+  {
+    "name": "Chicago Med",
+    "hydracker_id": "8239",
+    "sonarr_id": 1,
+    "zt_url": "?p=serie&id=25506-chicago-med-saison11"
+  },
+  {
+    "name": "9-1-1",
+    "hydracker_id": "95450",
+    "sonarr_id": 2,
+    "zt_url": "?p=serie&id=25553-9-1-1-saison9"
+  },
+  {
+    "name": "9-1-1: Nashville",
+    "hydracker_id": "2162943",
+    "sonarr_id": 6,
+    "zt_url": "?p=serie&id=25555-9-1-1-nashville-saison1"
+  },
+  {
+    "name": "Fire Country",
+    "hydracker_id": "211458",
+    "sonarr_id": 7,
+    "zt_url": "?p=serie&id=25620-fire-country-saison4"
+  },
+  {
+    "name": "Reacher",
+    "hydracker_id": "214359",
+    "sonarr_id": 8,
+    "zt_url": "?p=serie&id=24166-reacher-saison3"
+  }
+]
